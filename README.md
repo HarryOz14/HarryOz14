@@ -93,10 +93,10 @@ Advanced networking · Linux administration · Penetration testing · SOC & SIEM
 
 ## GitHub Activity
 
-<a href="https://github.com/HarryOz14"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HarryOz14&amp;bg_color=07120d&amp;color=86efac&amp;line=3ac77b&amp;point=ffffff&amp;area=true&amp;hide_border=true" alt="Live GitHub activity graph" /></a>
-
 <div align="center">
-  <img src="assets/signal.gif" width="100%" alt="Think secure. Stay curious." />
 
-  <i>Security is not a product, but a continuous process of learning, testing, and improving.</i>
+<a href="https://github.com/HarryOz14">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=HarryOz14&bg_color=07120d&color=86efac&line=3ac77b&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+</a>
+
 </div>
