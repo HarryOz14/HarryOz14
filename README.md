@@ -91,12 +91,12 @@ Advanced networking · Linux administration · Penetration testing · SOC & SIEM
 
 **Career direction:** Cybersecurity engineering, Red Team and Blue Team practice, internships, open-source security work, international CTF competitions and cybersecurity research.
 
-## GitHub Activity
+
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<a href="https://github.com/HarryOz14">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=HarryOz14&bg_color=07120d&color=86efac&line=3ac77b&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-</a>
+<img width="100%" src="https://raw.githubusercontent.com/HarryOz14/HarryOz14/output/snake.svg" alt="Matrix Contribution Snake"/>
 
 </div>
+
